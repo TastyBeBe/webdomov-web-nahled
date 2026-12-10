@@ -1,0 +1,20 @@
+1:"$Sreact.fragment"
+2:I[97367,["/webdomov-web-nahled/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+3:"$Sreact.suspense"
+7:I[97367,["/webdomov-web-nahled/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+8:I[97367,["/webdomov-web-nahled/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+9:I[27201,["/webdomov-web-nahled/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+b:I[39756,["/webdomov-web-nahled/_next/static/chunks/3fntmmi971322.js"],"default"]
+c:I[37457,["/webdomov-web-nahled/_next/static/chunks/3fntmmi971322.js"],"default"]
+6:X
+e:X
+e:C
+0:{"buildId":"bEfZkCzqbYlRyKkk7gH1t","data":[{"rsc":["$","$1","c",{"children":[null,null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"isPartial":"$@5","staleTime":"$6","varyParams":null},{"rsc":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L7",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0b0f12"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L8",null,{"children":["$","$3",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Stránka nenalezena | WEBDOMOV"}],["$","meta","1",{"name":"description","content":"Tahle stránka tu není. Odkaz je možná starý, nebo se do adresy vloudil překlep."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/webdomov-web-nahled/icon.svg?icon.2xw6v1gz0vorf.svg","sizes":"any","type":"image/svg+xml"}],["$","$L9","4",{}]]}]}]}],null]}],"isPartial":"$@a","staleTime":"$6","varyParams":null},{"rsc":["$","$1","c",{"children":[null,["$","$Lb",null,{"parallelRouterKey":"children","template":["$","$Lc",null,{}]}]]}],"isPartial":"$@d","staleTime":"$6","varyParams":"$e"}],"isUpgradeableISRFallback":false,"a":"$@f","rootVaryParams":null,"needsRuntimeRequest":"$@10"}
+4:null
+10:true
+6:300
+6:C
+f:0
+a:"$undefined"
+d:"$undefined"
+5:"$undefined"

@@ -1,0 +1,17 @@
+Self-hosted fonts of the visitor site (no third-party font service).
+
+inter-latin.woff2, inter-latin-ext.woff2
+  Inter (variable, wght 100-900), from @fontsource-variable/inter 5.3.0 (files inter-latin-wght-normal.woff2,
+  inter-latin-ext-wght-normal.woff2), subset with fontTools to the ranges declared in app/globals.css
+  (latin: U+0000-00FF and punctuation; latin-ext: U+0100-017F, U+0218-021B), hinting removed.
+  Licence: SIL Open Font License 1.1, see LICENSE-Inter.txt.
+
+wd-sans.woff2
+  WD Sans: our subset of Mona Sans 2.000 (variable, wdth 75-125, wght 200-900) in one file, made by
+  nastroje/pismo-wd-sans.py from @fontsource-variable/mona-sans 5.3.0 (files mona-sans-latin-wdth-normal.woff2 and
+  mona-sans-latin-ext-wdth-normal.woff2: the Latin Extended-A glyphs of the second joined into the first), subset to
+  Basic Latin, Latin-1 Supplement, Latin Extended-A and – — ‘ ’ ‚ “ ” „ … • € − (features ccmp, liga, kern, mark),
+  hinting and glyph names removed, family renamed (the licence reserves the name "Mona"). 91.3 KiB (the two
+  fontsource files were 127.9 KiB). `python3 nastroje/pismo-wd-sans.py --kontrola` compares every character's outline
+  and advance with the source files at twelve points of the design space.
+  Licence: SIL Open Font License 1.1, see LICENSE-WD-Sans.txt.

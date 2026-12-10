@@ -1,0 +1,2 @@
+:HL["/webdomov-web-nahled/_next/static/chunks/1bvidi502b740.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"(cs)","param":null,"prefetchHints":4144,"slots":{"children":{"name":"o-nas","param":null,"prefetchHints":4160,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"bEfZkCzqbYlRyKkk7gH1t"}
