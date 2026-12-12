@@ -1,2 +1,2 @@
 :HL["/webdomov-web-nahled/_next/static/chunks/0w0oq_qf38mri.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"(cs)","param":null,"prefetchHints":4144,"slots":{"children":{"name":"hledat","param":null,"prefetchHints":4160,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"PEV0Z6hqcQ8w9Rg2pVSWN"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"(cs)","param":null,"prefetchHints":4144,"slots":{"children":{"name":"hledat","param":null,"prefetchHints":4160,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"vHQoBsM6qUQgvX6fhyRuE"}
